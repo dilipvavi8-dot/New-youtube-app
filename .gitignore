@@ -1,0 +1,37 @@
+# Environment secrets
+.env
+*.env
+
+# GStack skills (external tool, not project code)
+gstack_skills/
+
+# Generated runtime content (media, logs, queue)
+instagram-ai-car-agent/content/agent_outputs/
+instagram-ai-car-agent/content/logs/
+instagram-ai-car-agent/content/outbox/
+instagram-ai-car-agent/content/published/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Generated content (large media files)
+content/agent_outputs/
+content/published/
+content/outbox/
+content/logs/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Node
+node_modules/
